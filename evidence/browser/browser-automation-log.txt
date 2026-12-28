@@ -1,0 +1,10 @@
+[2026-12-28T03:35:55.186Z] Launching isolated Chrome on port 9223 with user-data-dir: C:\Users\Chi Thien\.gemini\antigravity\brain\5e90f0de-8b91-475e-814c-dabc4feea93c\scratch\chrome-profile-9223
+[2026-12-28T03:35:55.647Z] Connected to CDP target: http://localhost:5190/ (ws://localhost:9223/devtools/page/192B603E865A7B52F106AE627A8F0DFA)
+[2026-12-28T03:35:56.086Z] Booking form mounted.
+[2026-12-28T03:35:56.100Z] Form action (Lịch gốc 09:00-10:00): SUBMITTED
+[2026-12-28T03:35:56.623Z] API Response for "Lịch gốc 09:00-10:00": HTTP 201 Created | body={"ok":true} | uiMessage="Đã đặt phòng"
+[2026-12-28T03:35:56.635Z] Form action (Lịch chồng giờ 09:30-10:30): SUBMITTED
+[2026-12-28T03:35:57.150Z] API Response for "Lịch chồng giờ 09:30-10:30": HTTP 201 Created | body={"ok":true} | uiMessage="Đã đặt phòng"
+[2026-12-28T03:35:58.185Z] Visible on Lịch của tôi contains "Lịch gốc 09:00-10:00": true
+[2026-12-28T03:35:58.185Z] Visible on Lịch của tôi contains "Lịch chồng giờ 09:30-10:30": true
+[2026-12-28T03:35:58.262Z] Screenshot saved to D:\Doanh nghiep\AI_Driven_Software_Development\S11\homework-session-11-bank\ex05\app\evidence\browser\browser-invalid-operation.png (46811 bytes)

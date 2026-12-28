@@ -1,0 +1,17 @@
+# Browser Audit Log (Patched Version)
+
+- Timestamp: 2026-12-28T10:27:21+07:00
+- Target URL: http://localhost:5190/ (Vite frontend) -> proxy /api -> http://localhost:5191 (Node server)
+- Chrome CDP Endpoint: http://localhost:9222/json/version (active, Chrome/159.0.8154.113)
+- Browser Subagent Tool: chrome_devtools MCP
+
+## Result: BLOCKED (Could not connect browser subagent to Chrome)
+Error encountered by browser subagent:
+`Could not connect to Chrome. Check if Chrome is running and remote debugging is enabled by going to chrome://inspect/#remote-debugging.`
+`Cause: Could not find DevToolsActivePort for chrome at C:\Users\Chi Thien\AppData\Local\Google\Chrome\User Data\DevToolsActivePort`
+`Cause: ENOENT: no such file or directory`
+
+## Reason
+Although Chrome was launched with `--remote-debugging-port=9222` (confirmed via `evidence/browser/cdp-version.json`), the `chrome_devtools` MCP server looks specifically for `DevToolsActivePort` inside the default Chrome user data directory (`C:\Users\Chi Thien\AppData\Local\Google\Chrome\User Data\DevToolsActivePort`). Because that file did not exist (e.g. separate `--user-data-dir` or `chrome://inspect/#remote-debugging` not enabled in the default profile), the browser subagent could not attach to take a live UI screenshot.
+
+No fake screenshot was created.

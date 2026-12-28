@@ -1,0 +1,14 @@
+﻿diff --git a/package-lock.json b/package-lock.json
+index 01efe8e..020cb1b 100644
+--- a/package-lock.json
++++ b/package-lock.json
+@@ -12,6 +12,9 @@
+       "devDependencies": {
+         "@vitejs/plugin-react": "5.0.2",
+         "vite": "7.1.5"
++      },
++      "engines": {
++        "node": ">=22.13.0"
+       }
+     },
+     "node_modules/@babel/code-frame": {

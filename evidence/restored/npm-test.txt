@@ -1,0 +1,24 @@
+﻿Timestamp: 2026-12-28T10:36:26+07:00
+Command: npm test
+Exit code: 0
+---
+
+> test
+> node --test
+
+✔ đặt được một lịch hợp lệ (217.8169ms)
+✔ giờ kết thúc không sau giờ bắt đầu thì bị từ chối (3.3173ms)
+✔ đặt chồng giờ cùng phòng bị từ chối (13.4896ms)
+✔ hai lịch liền kề đều được nhận (16.2777ms)
+✔ chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì (9.3895ms)
+✔ đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày (7.146ms)
+✔ hủy lịch chỉ đổi trạng thái, không xóa dòng (14.1302ms)
+✔ hủy lịch không tồn tại trả 404 (2.1359ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 468.3428
